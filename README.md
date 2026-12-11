@@ -62,3 +62,4 @@
   <img height="160" src="https://github-readme-stats.vercel.app/api?username=matheusschon&show_icons=true&hide_border=true&bg_color=0f1420&title_color=7dd3a8&icon_color=7dd3a8&text_color=e8ecf3&locale=pt-br" alt="Estatísticas do GitHub">
   <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=matheusschon&layout=compact&hide_border=true&bg_color=0f1420&title_color=7dd3a8&text_color=e8ecf3&locale=pt-br" alt="Linguagens mais usadas">
 
+</p>
